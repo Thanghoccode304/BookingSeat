@@ -1,0 +1,23 @@
+﻿@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+@layer base {
+  body {
+    background: radial-gradient(circle at top center, #1e1b4b 0%, #09090b 45%, #020617 100%);
+    min-height: 100vh;
+  }
+}
+
+.cinema-screen {
+  height: 10px;
+  border-radius: 50% / 100% 100% 0 0;
+  background: linear-gradient(90deg, transparent 0%, #f8fafc 20%, #ffffff 50%, #f8fafc 80%, transparent 100%);
+  box-shadow: 0 8px 32px rgba(248, 250, 252, 0.45), 0 2px 12px rgba(225, 29, 72, 0.35);
+}
+
+.cinema-screen-glow {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(225, 29, 72, 0.06) 45%, transparent 100%);
+  clip-path: polygon(6% 0%, 94% 0%, 100% 100%, 0% 100%);
+}
